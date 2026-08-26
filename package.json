@@ -1,8 +1,8 @@
 {
-  "name": "api-bus-app",
+  "name": "api-bus-favorites",
   "version": "0.1.0",
   "private": true,
-  "description": "Direct-bus departure planner for Singapore",
+  "description": "Direct-bus departure planner for Singapore, with saved favourites",
   "type": "module",
   "main": "src/index.js",
   "engines": {

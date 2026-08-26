@@ -1,8 +1,10 @@
-# api-bus-app
+# api-bus-favorites
 
 A direct-bus departure planner for Singapore.
 
-Live at **https://chuakangwei.github.io/api-bus-app/**
+Forked from [api-bus-app](https://github.com/chuakangwei/api-bus-app) to build out saved
+favourites. GitHub Pages is not enabled on this repo yet, so there is no live URL — run
+it locally with `npm run serve`.
 
 It answers one question: *which bus do I walk out and catch right now?* — between any
 two places, accounting for the walk to the stop, so it never recommends a bus you
@@ -101,8 +103,12 @@ walk that is really 13.
 ## Deploying
 
 `.github/workflows/pages.yml` publishes the repo root to GitHub Pages on every push to
-`main`, gated on lint and tests so a broken push cannot reach the live site. It stays
-dispatchable via `gh workflow run pages.yml`.
+`main`, gated on lint and tests. **Pages is not yet enabled for this repo**, so the
+workflow will fail until you enable it:
+
+```bash
+gh api -X POST repos/chuakangwei/api-bus-favorites/pages -f build_type=workflow
+```
 
 ## Known limits
 
